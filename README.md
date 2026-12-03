@@ -57,3 +57,10 @@ In the extracted folder, run these commands
 <h2>Credits</h2>
 Credits for the original code base this repository is based on at<b> <a href="https://github.com/D3VL/L3MON">L3MON</a></b>
 
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
